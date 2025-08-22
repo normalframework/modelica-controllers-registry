@@ -1,0 +1,140 @@
+{
+  "$schema": "../../schema/HookDefinition.json",
+  "name": "TerminalUnits.DualDuctMixConInletSensor",
+  "schedule": {
+    "rrule": "RRULE:FREQ=SECONDLY;INTERVAL=1"
+  },
+  "inputs": [
+    {
+      "name": "uOpeMod",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "u1CooAHU",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "u1HeaAHU",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VColDucDis_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VHotDucDis_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "TCooSet",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "THeaSet",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "TZon",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "TColSup",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "THotSup",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "ppmCO2",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "ppmCO2Set",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "u1Occ",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "u1Win",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "oveCooDamPos",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "oveFloSet",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "oveHeaDamPos",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "TDis",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    }
+  ],
+  "groupVariables": [
+    {
+      "label": "VAdjAreBreZon_flow"
+    },
+    {
+      "label": "VAdjPopBreZon_flow"
+    },
+    {
+      "label": "VMinOA_flow"
+    },
+    {
+      "label": "VSet_flow"
+    },
+    {
+      "label": "VZonAbsMin_flow"
+    },
+    {
+      "label": "VZonDesMin_flow"
+    },
+    {
+      "label": "yCO2"
+    },
+    {
+      "label": "yColDucPreResReq"
+    },
+    {
+      "label": "yColFloSenAla"
+    },
+    {
+      "label": "yColLeaDamAla"
+    },
+    {
+      "label": "yCooDam"
+    },
+    {
+      "label": "yHeaDam"
+    },
+    {
+      "label": "yHeaFanReq"
+    },
+    {
+      "label": "yHotDucPreResReq"
+    },
+    {
+      "label": "yHotFloSenAla"
+    },
+    {
+      "label": "yHotLeaDamAla"
+    },
+    {
+      "label": "yLowFloAla"
+    },
+    {
+      "label": "yZonCooTemResReq"
+    },
+    {
+      "label": "yZonHeaTemResReq"
+    }
+  ]
+}

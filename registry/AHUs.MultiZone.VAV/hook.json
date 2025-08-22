@@ -1,0 +1,183 @@
+{
+  "$schema": "../../schema/HookDefinition.json",
+  "name": "AHUs.MultiZone.VAV",
+  "schedule": {
+    "rrule": "RRULE:FREQ=SECONDLY;INTERVAL=1"
+  },
+  "inputs": [
+    {
+      "name": "uOutAirFra_max",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VAirOut_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VSumAdjAreBreZon_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VSumAdjPopBreZon_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VSumZonPri_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "dpDuc",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "uAhuOpeMod",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "uZonPreResReq",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "TOut",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "u1SupFan",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "uZonTemResReq",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "dpMinOutDam",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "hAirOut",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "hAirRet",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "TAirRet",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "uCO2Loo_max",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "TAirMix",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "TAirSup",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "u1FreSta",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "u1SofSwiRes",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "dpBui",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VAirRet_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VAirSup_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VSumZonAbsMin_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    },
+    {
+      "name": "VSumZonDesMin_flow",
+      "mode": "HOOK_INPUT_MODE_MATRIX"
+    }
+  ],
+  "groupVariables": [
+    {
+      "label": "dpDisSet"
+    },
+    {
+      "label": "TAirSupSet"
+    },
+    {
+      "label": "VEffAirOut_flow_min"
+    },
+    {
+      "label": "y1EneCHWPum"
+    },
+    {
+      "label": "y1MinOutDam"
+    },
+    {
+      "label": "y1RelDam"
+    },
+    {
+      "label": "y1RelFan"
+    },
+    {
+      "label": "y1RetFan"
+    },
+    {
+      "label": "y1SupFan"
+    },
+    {
+      "label": "yAla"
+    },
+    {
+      "label": "yChiPlaReq"
+    },
+    {
+      "label": "yChiWatResReq"
+    },
+    {
+      "label": "yCooCoi"
+    },
+    {
+      "label": "yDpBui"
+    },
+    {
+      "label": "yHeaCoi"
+    },
+    {
+      "label": "yHotWatPlaReq"
+    },
+    {
+      "label": "yHotWatResReq"
+    },
+    {
+      "label": "yMinOutDam"
+    },
+    {
+      "label": "yOutDam"
+    },
+    {
+      "label": "yRelDam"
+    },
+    {
+      "label": "yRelFan"
+    },
+    {
+      "label": "yRetDam"
+    },
+    {
+      "label": "yRetFan"
+    },
+    {
+      "label": "ySupFan"
+    }
+  ]
+}
