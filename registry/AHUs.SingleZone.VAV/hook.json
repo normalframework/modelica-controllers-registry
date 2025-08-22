@@ -7,123 +7,123 @@
   "inputs": [
     {
       "name": "hAirRet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "hOut",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TAirRet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TAirSup",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uSupFan_actual",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TZon",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TAirMix",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1FreSta",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1SofSwiRes",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "ppmCO2",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "ppmCO2Set",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1OccSen",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1Win",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "cooDowTim",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "cooSetAdj",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "heaSetAdj",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "setAdj",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "tNexOcc",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TOccCooSet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TOccHeaSet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TUnoCooSet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TUnoHeaSet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1Occ",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uCooDemLimLev",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uHeaDemLimLev",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "warUpTim",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uCooCoi_actual",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uHeaCoi_actual",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uOutDam",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "dpBui",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     }
   ],
   "groupVariables": [

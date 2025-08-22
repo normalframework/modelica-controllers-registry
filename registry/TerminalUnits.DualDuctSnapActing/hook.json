@@ -7,79 +7,79 @@
   "inputs": [
     {
       "name": "uOpeMod",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1CooAHU",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1HeaAHU",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VColDucDis_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VDis_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VHotDucDis_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TCooSet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "THeaSet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TZon",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TColSup",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "THotSup",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "ppmCO2",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "ppmCO2Set",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1Occ",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1Win",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "oveCooDamPos",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "oveFloSet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "oveHeaDamPos",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TDis",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     }
   ],
   "groupVariables": [

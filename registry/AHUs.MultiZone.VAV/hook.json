@@ -7,103 +7,103 @@
   "inputs": [
     {
       "name": "uOutAirFra_max",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VAirOut_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VSumAdjAreBreZon_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VSumAdjPopBreZon_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VSumZonPri_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "dpDuc",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uAhuOpeMod",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uZonPreResReq",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TOut",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1SupFan",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uZonTemResReq",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "dpMinOutDam",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "hAirOut",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "hAirRet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TAirRet",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "uCO2Loo_max",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TAirMix",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "TAirSup",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1FreSta",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "u1SofSwiRes",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "dpBui",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VAirRet_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VAirSup_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VSumZonAbsMin_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     },
     {
       "name": "VSumZonDesMin_flow",
-      "mode": "HOOK_INPUT_MODE_MATRIX"
+      "mode": "HOOK_INPUT_MODE_GROUPED"
     }
   ],
   "groupVariables": [

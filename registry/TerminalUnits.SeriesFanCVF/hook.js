@@ -1,5 +1,5 @@
 const NormalSdk = require("@normalframework/applications-sdk");
-const controller = require("../lib/registry/registry/lib/Buildings/Controls/OBC/ASHRAE/G36/TerminalUnits/SeriesFanCVF/Controller.js");
+const controller = require("../lib/Buildings/Controls/OBC/ASHRAE/G36/TerminalUnits/SeriesFanCVF/Controller.js");
 const TimeManager = require("../lib/TimeManager");
 const instance = controller({});
 
