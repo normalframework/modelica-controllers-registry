@@ -7,86 +7,93 @@
   "inputs": [
     {
       "name": "u1SupFan",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uOpeMod",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "VOut_flow_normalized",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "VOutMinSet_flow_normalized",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "hAirRet",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TAirRet",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "hAirOut",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TOut",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uFreProSta",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uTSup",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uSupFan",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "dpMinOutDam",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "effAbsOutAir_normalized",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "effDesOutAir_normalized",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uCO2Loo_max",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     }
   ],
-  "groupVariables": [
+  "outputs": [
     {
-      "label": "y1MinOutDam"
+      "label": "y1MinOutDam",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yEnaMinOut"
+      "label": "yEnaMinOut",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yMinOutDam"
+      "label": "yMinOutDam",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yOutDam"
+      "label": "yOutDam",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yOutDam_min"
+      "label": "yOutDam_min",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yRelDam"
+      "label": "yRelDam",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yRetDam"
+      "label": "yRetDam",
+      "type": "VARIABLE_TYPE_GROUPED"
     }
   ]
 }

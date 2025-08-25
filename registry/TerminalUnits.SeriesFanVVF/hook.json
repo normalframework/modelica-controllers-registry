@@ -7,144 +7,165 @@
   "inputs": [
     {
       "name": "uOpeMod",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TDis",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TSup",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "u1Fan",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "u1HotPla",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "u1TerFan",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "VPri_flow",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TCooSet",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "THeaSet",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TZon",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "oveFloSet",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TSupSet",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "ppmCO2",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "ppmCO2Set",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "u1Occ",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "u1Win",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "oveDamPos",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "oveFan",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uHeaOff",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     }
   ],
-  "groupVariables": [
+  "outputs": [
     {
-      "label": "VAdjAreBreZon_flow"
+      "label": "VAdjAreBreZon_flow",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "VAdjPopBreZon_flow"
+      "label": "VAdjPopBreZon_flow",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "VFan_flow_Set"
+      "label": "VFan_flow_Set",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "VMinOA_flow"
+      "label": "VMinOA_flow",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "VSet_flow"
+      "label": "VSet_flow",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "VZonAbsMin_flow"
+      "label": "VZonAbsMin_flow",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "VZonDesMin_flow"
+      "label": "VZonDesMin_flow",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "y1Fan"
+      "label": "y1Fan",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yCO2"
+      "label": "yCO2",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yDam"
+      "label": "yDam",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yFanStaAla"
+      "label": "yFanStaAla",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yFloSenAla"
+      "label": "yFloSenAla",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yHeaValResReq"
+      "label": "yHeaValResReq",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yHotWatPlaReq"
+      "label": "yHotWatPlaReq",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yLeaDamAla"
+      "label": "yLeaDamAla",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yLeaValAla"
+      "label": "yLeaValAla",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yLowFloAla"
+      "label": "yLowFloAla",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yLowTemAla"
+      "label": "yLowTemAla",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yVal"
+      "label": "yVal",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yZonPreResReq"
+      "label": "yZonPreResReq",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yZonTemResReq"
+      "label": "yZonTemResReq",
+      "type": "VARIABLE_TYPE_GROUPED"
     }
   ]
 }

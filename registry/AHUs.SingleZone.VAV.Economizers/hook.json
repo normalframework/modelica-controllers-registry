@@ -7,65 +7,69 @@
   "inputs": [
     {
       "name": "u1SupFan",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uFreProSta",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uOpeMod",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uSupFan_actual",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "VOutMinSet_flow",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "hAirRet",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TAirRet",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "hOut",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TOut",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "uZonSta",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TAirSup",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     },
     {
       "name": "TSupHeaEcoSet",
-      "mode": "HOOK_INPUT_MODE_GROUPED"
+      "type": "HOOK_INPUT_TYPE_GROUPED"
     }
   ],
-  "groupVariables": [
+  "outputs": [
     {
-      "label": "yHeaCoi"
+      "label": "yHeaCoi",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yOutDam"
+      "label": "yOutDam",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yOutDam_min"
+      "label": "yOutDam_min",
+      "type": "VARIABLE_TYPE_GROUPED"
     },
     {
-      "label": "yRetDam"
+      "label": "yRetDam",
+      "type": "VARIABLE_TYPE_GROUPED"
     }
   ]
 }
