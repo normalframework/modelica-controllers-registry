@@ -1,5 +1,5 @@
 {
-  "$schema": "../../schema/HookDefinition.json",
+  "$schema": "https://portal.normal-online.net/schema/HookDefinition.json",
   "name": "AHUs.MultiZone.VAV.Economizers",
   "schedule": {
     "rrule": "RRULE:FREQ=SECONDLY;INTERVAL=1"

@@ -1,5 +1,5 @@
 {
-  "$schema": "../../schema/RegistryDefinition.json",
+  "$schema": "https://portal.normal-online.net/schema/HookRegistry.json",
   "name": "Modelica Controllers",
   "hooks": [
     {
